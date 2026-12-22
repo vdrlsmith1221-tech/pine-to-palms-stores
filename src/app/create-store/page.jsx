@@ -85,12 +85,14 @@ export default function CreateStorePage() {
               />
               <p className="text-xs text-gray-500 mt-1">Example: 7 for weekly, 30 for monthly, 90 for quarterly</p>
             </div>
+            <div>
+              <label className="block text-sm font-medium">Client / Organization</label>
               <input
                 type="text"
                 value={organization}
                 onChange={(e) => setOrganization(e.target.value)}
                 className="mt-1 w-full border border-gray-300 rounded px-3 py-2"
-                placeholder="e.g. Cianbro or Lincoln High School"
+                placeholder="e.g. Example Company or School"
               />
             </div>
             <button
