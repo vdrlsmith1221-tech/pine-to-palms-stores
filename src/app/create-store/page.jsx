@@ -8,6 +8,7 @@ export default function CreateStorePage() {
   const [name, setName] = useState("");
   const [type, setType] = useState("Client Reorder Store");
   const [gatherDays, setGatherDays] = useState("30");
+  const [organization, setOrganization] = useState("");
   const [saving, setSaving] = useState(false);
 
   const handleCreate = async (e) => {
